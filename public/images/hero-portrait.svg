@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <linearGradient id="sunlitBg" x1="0" y1="0" x2="800" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="50%" stop-color="#FFF3D6"/>
+      <stop offset="100%" stop-color="#FFE4C9"/>
+    </linearGradient>
+    <linearGradient id="archGrad" x1="400" y1="68" x2="400" y2="920" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF9EB"/>
+      <stop offset="55%" stop-color="#FFEAD2"/>
+      <stop offset="100%" stop-color="#FFDCC0"/>
+    </linearGradient>
+    <linearGradient id="orangeGold" x1="180" y1="140" x2="620" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2B94B"/>
+      <stop offset="50%" stop-color="#E2833C"/>
+      <stop offset="100%" stop-color="#C96A27"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="34%" r="48%">
+      <stop offset="0%" stop-color="#FFE89E" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FFE89E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#sunlitBg)"/>
+  <rect width="800" height="1000" fill="url(#halo)"/>
+
+  <!-- Double Sunlit Champagne & Apricot Arch -->
+  <path d="M88 924 V355 C88 182 228 62 400 62 C572 62 712 182 712 355 V924 Z" fill="url(#archGrad)" stroke="url(#orangeGold)" stroke-width="2" stroke-opacity="0.65"/>
+  <path d="M114 900 V360 C114 205 242 90 400 90 C558 90 686 205 686 360 V900 Z" stroke="#D99B26" stroke-width="1.2" stroke-opacity="0.45"/>
+
+  <!-- Monogram Crest -->
+  <g transform="translate(400 355)">
+    <circle cx="0" cy="0" r="106" fill="#FFFFFF" fill-opacity="0.94" stroke="url(#orangeGold)" stroke-width="2.2"/>
+    <circle cx="0" cy="0" r="88" stroke="#E2833C" stroke-opacity="0.32" stroke-width="1.2" stroke-dasharray="4 6"/>
+    <text x="0" y="14" text-anchor="middle" font-family="Georgia, serif" font-size="56" font-weight="500" letter-spacing="6" fill="#C96A27">AS</text>
+    <text x="0" y="45" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" letter-spacing="4.5" fill="#B87A14">ANCHOR SHREYAA</text>
+  </g>
+
+  <!-- Editorial Caption -->
+  <line x1="250" y1="538" x2="550" y2="538" stroke="#E2833C" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="400" y="592" text-anchor="middle" font-family="Georgia, serif" font-size="40" font-weight="600" fill="#231B15">Shreya Khabiya</text>
+  <text x="400" y="634" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" letter-spacing="4" fill="#C96A27">CERTIFIED PROFESSIONAL ANCHOR</text>
+  <text x="400" y="672" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="21" fill="#8C591A">Pune (Pimpri-Chinchwad) • M.Com</text>
+
+  <!-- Replacement Instruction Badge -->
+  <rect x="155" y="782" width="490" height="58" rx="29" fill="#FFFFFF" fill-opacity="0.96" stroke="url(#orangeGold)" stroke-width="1.5"/>
+  <text x="400" y="816" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="600" letter-spacing="0.4" fill="#5A4633">
+    Portrait Placeholder — Drop photo in /public/images/
+  </text>
+</svg>

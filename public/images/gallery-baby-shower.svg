@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="800" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6FAEE"/>
+      <stop offset="100%" stop-color="#E2F0DB"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg3)"/>
+  <rect x="32" y="32" width="736" height="736" rx="18" stroke="#538A5E" stroke-opacity="0.35" stroke-width="1.5"/>
+  <circle cx="400" cy="310" r="96" fill="#FFFFFF" stroke="#538A5E" stroke-opacity="0.45" stroke-width="1.8"/>
+  <circle cx="400" cy="310" r="78" stroke="#E2B74B" stroke-dasharray="4 6" stroke-width="1.4"/>
+  <path d="M400 280 L407 298 L426 298 L411 310 L417 328 L400 317 L383 328 L389 310 L374 298 L393 298 Z" stroke="#3B6E47" stroke-width="2" fill="#FFF7DC"/>
+  <text x="400" y="476" text-anchor="middle" font-family="Georgia, serif" font-size="36" fill="#1F3B27">Intimate Family Blessings</text>
+  <text x="400" y="518" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" letter-spacing="3.5" fill="#3B6E47">BABY SHOWERS</text>
+  <text x="400" y="700" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#486650">Replace with /public/images/gallery-baby-shower.jpg</text>
+</svg>

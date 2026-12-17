@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 720" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1000" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF9E2"/>
+      <stop offset="100%" stop-color="#FCE7B2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="720" fill="url(#bg2)"/>
+  <rect x="32" y="32" width="936" height="656" rx="18" stroke="#D49D2E" stroke-opacity="0.5" stroke-width="1.5"/>
+  <line x1="180" y1="160" x2="820" y2="160" stroke="#D49D2E" stroke-opacity="0.35"/>
+  <line x1="180" y1="540" x2="820" y2="540" stroke="#D49D2E" stroke-opacity="0.35"/>
+  <rect x="444" y="210" width="112" height="112" rx="56" fill="#FFFFFF" stroke="#D49D2E" stroke-width="2"/>
+  <rect x="478" y="246" width="44" height="34" rx="4" stroke="#B87D14" stroke-width="2.2"/>
+  <path d="M491 246 V239 H509 V246" stroke="#B87D14" stroke-width="2.2"/>
+  <text x="500" y="388" text-anchor="middle" font-family="Georgia, serif" font-size="40" fill="#3A280A">Leadership Summits &amp; Award Galas</text>
+  <text x="500" y="432" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" letter-spacing="4" fill="#A66E12">CORPORATE STAGE PRESENCE</text>
+  <text x="500" y="620" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#6F5624">Replace with /public/images/gallery-corporate.jpg</text>
+</svg>

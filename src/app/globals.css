@@ -1,0 +1,172 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-alabaster: #FFFBF4;
+  --color-butter: #FFF5DC;
+  --color-apricot-soft: #FFEAD6;
+  --color-espresso: #231B15;
+  --color-taupe: #66584D;
+  --color-apricot: #DF7E38;
+  --color-apricot-hover: #C86425;
+  --color-honey: #D49D2E;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+    background-color: #FFFBF4;
+    color: #231B15;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: #FFFBF4;
+    color: #231B15;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  ::selection {
+    background-color: rgba(255, 214, 138, 0.45);
+    color: #231B15;
+  }
+
+  :where(a, button, input, select, textarea, summary):focus-visible {
+    outline: 2px solid #C86425;
+    outline-offset: 3px;
+  }
+}
+
+/* Sunlit Luxury Surfaces */
+.luxury-card {
+  background-color: #FFFFFF;
+  border: 1px solid rgba(226, 174, 86, 0.34);
+  box-shadow: 0 18px 44px -24px rgba(212, 132, 46, 0.22);
+}
+
+.luxury-ivory-card {
+  background: linear-gradient(135deg, #FFF7E2 0%, #FFEEDB 100%);
+  border: 1px solid rgba(224, 152, 68, 0.35);
+}
+
+/* Warm sunlit light-yellow & light-orange ambient hero wash */
+.hero-ambient-glow {
+  background:
+    radial-gradient(58% 58% at 86% 16%, rgba(255, 224, 130, 0.42) 0%, rgba(255, 224, 130, 0) 70%),
+    radial-gradient(54% 52% at 12% 28%, rgba(255, 204, 162, 0.36) 0%, rgba(255, 204, 162, 0) 70%),
+    radial-gradient(48% 45% at 55% 90%, rgba(255, 240, 194, 0.45) 0%, rgba(255, 240, 194, 0) 70%),
+    #FFFBF4;
+}
+
+.btn-sunlit-gold {
+  background: linear-gradient(135deg, #E2833C 0%, #D99B26 100%);
+  color: #FFFFFF;
+  box-shadow: 0 12px 26px -10px rgba(217, 132, 46, 0.55);
+}
+
+.btn-sunlit-gold:hover {
+  background: linear-gradient(135deg, #CC6D28 0%, #C2871B 100%);
+  box-shadow: 0 16px 32px -10px rgba(204, 109, 40, 0.62);
+}
+
+/* Accessible visually-hidden utility (keeps focusable skip links visible on focus) */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* Form control baseline: prevents iOS zoom (16px minimum) & improves touch ergonomics */
+.luxury-input {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.75rem 1rem;
+  font: inherit;
+  font-size: max(1rem, 1em);
+  line-height: 1.5;
+  color: #231B15;
+  background-color: #FFFFFF;
+  border: 1px solid rgba(217, 155, 38, 0.42);
+  border-radius: 0.875rem;
+  transition: border-color 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+}
+
+.luxury-input::placeholder {
+  color: #95867A;
+}
+
+.luxury-input:hover {
+  border-color: rgba(223, 126, 56, 0.75);
+}
+
+.luxury-input:focus {
+  border-color: #DF7E38;
+  box-shadow: 0 0 0 3px rgba(255, 208, 128, 0.35);
+  outline: none;
+}
+
+.luxury-input:focus-visible {
+  outline: 2px solid #C86425;
+  outline-offset: 2px;
+}
+
+/* Validate only after user interaction or submit attempt */
+.luxury-input:is(:user-invalid, .user-invalid-fallback, [aria-invalid="true"]) {
+  border-color: #B42318;
+  background-color: #FEF3F2;
+}
+
+/* Native <dialog> mobile navigation drawer with smooth slide-in from right */
+dialog.mobile-drawer {
+  margin: 0;
+  margin-left: auto;
+  padding: 0;
+  border: 0;
+  width: min(22rem, 86vw);
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  background: linear-gradient(180deg, #FFFBF4 0%, #FFF3DF 100%);
+  color: #231B15;
+  border-left: 1px solid rgba(223, 155, 56, 0.35);
+  box-shadow: -20px 0 50px rgba(145, 92, 34, 0.18);
+  transform: translateX(100%);
+  transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+dialog.mobile-drawer[open] {
+  transform: translateX(0);
+}
+
+dialog.mobile-drawer::backdrop {
+  background-color: rgba(45, 32, 20, 0.38);
+  backdrop-filter: blur(4px);
+}
+
+@starting-style {
+  dialog.mobile-drawer[open] {
+    transform: translateX(100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  dialog.mobile-drawer {
+    transition: none;
+  }
+}

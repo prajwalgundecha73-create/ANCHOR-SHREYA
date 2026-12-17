@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 720" fill="none">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="1000" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF0EE"/>
+      <stop offset="100%" stop-color="#FCD8D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="720" fill="url(#bg5)"/>
+  <rect x="32" y="32" width="936" height="656" rx="18" stroke="#D16B5A" stroke-opacity="0.4" stroke-width="1.5"/>
+  <circle cx="484" cy="270" r="40" stroke="#C8644B" stroke-width="2.4"/>
+  <circle cx="516" cy="270" r="40" stroke="#D99B26" stroke-width="2.4"/>
+  <text x="500" y="388" text-anchor="middle" font-family="Georgia, serif" font-size="40" fill="#462018">Silver &amp; Golden Anniversaries</text>
+  <text x="500" y="432" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" letter-spacing="4" fill="#B85640">TIMELESS TOASTS &amp; TRIBUTES</text>
+  <text x="500" y="620" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#77473D">Replace with /public/images/gallery-anniversary.jpg</text>
+</svg>

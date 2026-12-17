@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="800" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF5DF"/>
+      <stop offset="100%" stop-color="#FFD8AC"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg4)"/>
+  <rect x="36" y="36" width="728" height="928" rx="20" stroke="#DF7E38" stroke-opacity="0.45" stroke-width="1.5"/>
+  <circle cx="400" cy="390" r="88" fill="#FFFFFF" stroke="#DF7E38" stroke-width="1.8"/>
+  <path d="M368 410 H432 M376 410 V386 H424 V410 M388 386 V374 M400 386 V370 M412 386 V374" stroke="#DF7E38" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="400" y="548" text-anchor="middle" font-family="Georgia, serif" font-size="36" fill="#4A270C">Milestone Birthday Soirées</text>
+  <text x="400" y="590" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" letter-spacing="3.5" fill="#C86425">CURATED CROWD ENGAGEMENT</text>
+  <text x="400" y="885" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#744B27">Replace with /public/images/gallery-birthday.jpg</text>
+</svg>
